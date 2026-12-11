@@ -1,0 +1,82 @@
+[
+  {
+    "id": "demo-001",
+    "type": "article-journal",
+    "title": "[FICTIONAL DEMO] Research questions and conceptual frameworks",
+    "author": [
+      {
+        "family": "Example",
+        "given": "Alex"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Fictional Demonstration Journal",
+    "abstract": "This is a fictional test record. We drew on social identity theory. Not a real publication or academic evidence."
+  },
+  {
+    "id": "demo-002",
+    "type": "article-journal",
+    "title": "[FICTIONAL DEMO] Designing a survey study",
+    "author": [
+      {
+        "family": "Example",
+        "given": "Taylor"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Fictional Demonstration Journal",
+    "abstract": "This is a fictional test record. We employed a structured survey. Not a real publication or academic evidence."
+  },
+  {
+    "id": "demo-003",
+    "type": "article-journal",
+    "title": "[FICTIONAL DEMO] Evaluating a hypothetical intervention",
+    "author": [
+      {
+        "family": "Example",
+        "given": "Jordan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Fictional Demonstration Journal",
+    "abstract": "This is a fictional test record. We used a randomized controlled trial. Not a real publication or academic evidence."
+  },
+  {
+    "id": "demo-004",
+    "type": "article-journal",
+    "title": "[FICTIONAL DEMO] Synthesizing evidence and identifying gaps",
+    "author": [
+      {
+        "family": "Example",
+        "given": "Morgan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Fictional Demonstration Journal",
+    "abstract": "This is a fictional test record. We conducted a systematic review. Not a real publication or academic evidence."
+  }
+]

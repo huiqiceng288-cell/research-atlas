@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software in research, please cite Research Atlas."
+title: "Research Atlas: Human-AI Collaboration Literature Map"
+type: software
+authors:
+  - name: "Research Atlas Contributors"
+license: MIT
+keywords:
+  - literature management
+  - academic research
+  - Zotero
+  - human-AI collaboration

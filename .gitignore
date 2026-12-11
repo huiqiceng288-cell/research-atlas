@@ -1,0 +1,80 @@
+# OS and editors
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+# Build, caches and environments
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Credentials
+.env
+.env.*
+!.env.example
+config.local.*
+config.private.*
+secrets/
+credentials/
+*credentials*.json
+*api_key*.json
+*api-key*.json
+*.pem
+*.key
+*.p12
+*.pfx
+# Private research and files
+private/
+personal/
+user-data/
+research-data/
+local-data/
+pdfs/
+papers/
+attachments/
+uploads/
+downloads/
+*.pdf
+*.PDF
+*.bib
+*.ris
+*.csl.json
+!/examples/demo-library.csl.json
+# Databases and browser storage
+IndexedDB/
+Local Storage/
+Session Storage/
+browser-data/
+browser-profile/
+browser-cache/
+zotero-data/
+zotero.sqlite*
+*.sqlite*
+*.db
+*.ldb
+# Exported projects, backups, logs
+backups/
+exports/
+outputs/
+*backup*.json
+*Backup*.json
+ResearchAtlas_*.json
+Research_Atlas*.html
+*_Research_Atlas*.html
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.log
+*.tmp
+*.bak
+assets/private-screenshots/

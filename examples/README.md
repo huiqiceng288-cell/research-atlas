@@ -1,0 +1,2 @@
+# Demo data
+`demo-library.csl.json` contains four explicitly fictional metadata records (no DOI, PDF or actual research findings). In the app, choose 导入与精读设置 → 从 Zotero 导入（CSL-JSON） → select the file → confirm. Test cards, timeline, themes, reading state, and project switching without an API. For PDF rendering, associate a PDF you own or have permission to read; example metadata does not contain attachments.

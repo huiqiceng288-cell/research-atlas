@@ -1,0 +1,2 @@
+# Screenshots
+Use the fictional CSL-JSON demo library and a fresh project. Capture overview.png, literature-map.png, timeline.png, library.png, reader.png, highlight.png, projects.png and zotero.png. Review every image for personal data, filenames, credentials and unpublished research. Uncomment the corresponding README image references once images exist. No fabricated UI screenshots are distributed.
